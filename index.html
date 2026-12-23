@@ -1,398 +1,115 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Auwal Musa | Data Analyst</title>
-
-  <!-- SEO & Social Meta -->
-  <meta name="description" content="Data Analyst. I turn messy operational data into insights that change decisions. SQL, Python, Power BI, Excel.">
-  <meta property="og:title" content="Auwal Musa | Data Analyst">
-  <meta property="og:description" content="Data analytics portfolio: churn modelling, compliance gap analysis, NHS performance analytics. SQL, Python, Power BI.">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Anime.js for scroll/entrance animations -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            display: ['"DM Sans"', 'sans-serif'],
-            body: ['"DM Sans"', 'sans-serif']
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    :root {
-      --bg-primary: #FAFBFC;
-      --bg-secondary: #FFFFFF;
-      --bg-accent: #F0F4FF;
-      --text-primary: #0F172A;
-      --text-secondary: #475569;
-      --text-muted: #94A3B8;
-      --accent: #3B82F6;
-      --accent-hover: #2563EB;
-      --accent-subtle: #EFF6FF;
-      --border: #E2E8F0;
-      --card-bg: #FFFFFF;
-      --card-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06);
-      --card-shadow-hover: 0 10px 25px rgba(0,0,0,0.06), 0 4px 10px rgba(0,0,0,0.04);
-      --radius: 12px;
-      --radius-sm: 8px;
-    }
-    .dark {
-      --bg-primary: #0B1120;
-      --bg-secondary: #111827;
-      --bg-accent: #1E293B;
-      --text-primary: #F1F5F9;
-      --text-secondary: #94A3B8;
-      --text-muted: #64748B;
-      --accent: #60A5FA;
-      --accent-hover: #3B82F6;
-      --accent-subtle: #1E3A5F;
-      --border: #1E293B;
-      --card-bg: #1E293B;
-      --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
-      --card-shadow-hover: 0 10px 25px rgba(0,0,0,0.4);
-    }
-
-    body { background: var(--bg-primary); color: var(--text-primary); }
-
-    .hero-grid {
-      background-image: radial-gradient(circle, var(--border) 1px, transparent 1px);
-      background-size: 28px 28px;
-    }
-
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--card-shadow);
-      transition: box-shadow .3s ease, transform .3s ease;
-    }
-    .card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-3px); }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-      border-radius: var(--radius-sm);
-      transition: all .3s ease;
-    }
-    .btn-primary:hover { background: var(--accent-hover); transform: scale(1.02); box-shadow: 0 6px 16px rgba(59,130,246,.25); }
-
-    .btn-secondary {
-      border: 1px solid var(--border);
-      color: var(--text-primary);
-      background: var(--bg-secondary);
-      border-radius: var(--radius-sm);
-      transition: all .3s ease;
-    }
-    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
-
-    .tag {
-      background: var(--accent-subtle);
-      color: var(--accent);
-      border-radius: 999px;
-      font-size: .75rem;
-      font-weight: 500;
-      padding: .25rem .75rem;
-    }
-
-    .framework-label {
-      color: var(--accent);
-      font-weight: 700;
-      font-size: .7rem;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-
-    .skip-link {
-      position: absolute; left: -9999px; top: 0;
-      background: var(--accent); color: #fff; padding: .5rem 1rem; z-index: 100;
-    }
-    .skip-link:focus { left: 0; }
-
-    #theme-toggle svg { transition: transform .4s ease; }
-    #theme-toggle:hover svg { transform: rotate(40deg); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auwal Musa, PhD | Electrochemistry and Battery Diagnostics</title>
+<meta name="description" content="Auwal Musa, Chartered Chemist in Bristol. Explore a battery field investigation, reproducible Python tools and research on electrochemical sensors.">
+<link rel="canonical" href="https://auwalmusa.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Auwal Musa, PhD | Electrochemistry and Battery Diagnostics">
+<meta property="og:description" content="Did Cell 1 really fall to 0.649 V? Explore the field data, read the investigation and reproduce the analysis.">
+<meta property="og:url" content="https://auwalmusa.github.io/">
+<meta property="og:image" content="https://auwalmusa.github.io/assets/field-study.png">
+<meta property="og:image:alt" content="Battery Diagnostics. Cell 1 drops to 0.649 V while the median of its peers stays near 3.34 V.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/ui.js"></script>
+<script defer src="assets/system14.js"></script>
+<script defer src="assets/trace.js"></script>
 </head>
-
-<body class="font-body transition-colors duration-300">
-  <a href="#main" class="skip-link">Skip to content</a>
-
-  <!-- ============ NAV ============ -->
-  <header class="sticky top-0 z-50 backdrop-blur-md" style="background: color-mix(in srgb, var(--bg-primary) 85%, transparent); border-bottom: 1px solid var(--border);">
-    <nav class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between" aria-label="Main navigation">
-      <a href="#top" class="font-display font-bold text-lg" style="color: var(--text-primary);">AM<span style="color: var(--accent);">.</span></a>
-      <div class="hidden md:flex items-center gap-8 text-sm font-medium" style="color: var(--text-secondary);">
-        <a href="#projects" class="hover:opacity-70 transition">Projects</a>
-        <a href="#process" class="hover:opacity-70 transition">How I Work</a>
-        <a href="#about" class="hover:opacity-70 transition">About</a>
-        <a href="#contact" class="hover:opacity-70 transition">Contact</a>
-      </div>
-      <div class="flex items-center gap-3">
-        <button id="theme-toggle" aria-label="Toggle dark mode" class="p-2 rounded-lg focus-visible:ring-2" style="border: 1px solid var(--border);">
-          <svg id="icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>
-          <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-        </button>
-        <a href="#contact" class="btn-primary hidden sm:inline-block px-4 py-2 text-sm font-medium">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main">
-
-    <!-- ============ HERO ============ -->
-    <section id="top" class="hero-grid">
-      <div class="max-w-6xl mx-auto px-5 pt-20 pb-24 md:pt-28 md:pb-32 text-center">
-        <h1 data-animate="fade-up" data-delay="100" class="font-display font-bold text-4xl md:text-6xl leading-tight max-w-3xl mx-auto">
-          Auwal Musa
-        </h1>
-        <p data-animate="fade-up" data-delay="200" class="font-display font-bold text-xl md:text-2xl mt-3" style="color: var(--accent);">
-          Data Analyst
-        </p>
-        <p data-animate="fade-up" data-delay="300" class="mt-6 text-base md:text-lg max-w-2xl mx-auto" style="color: var(--text-secondary);">
-          I turn messy operational data into insights that change decisions. Every project below follows the same discipline: a clear business problem, transparent methods, and a recommendation someone can act on.
-        </p>
-        <div data-animate="fade-up" data-delay="400" class="mt-9 flex flex-wrap justify-center gap-4">
-          <a href="#projects" class="btn-primary px-6 py-3 font-medium">View Projects</a>
-          <a href="#contact" class="btn-secondary px-6 py-3 font-medium">Get in Touch</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SKILLS STRIP ============ -->
-    <section aria-label="Core skills" style="background: var(--bg-secondary); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-      <div class="max-w-6xl mx-auto px-5 py-6 flex flex-wrap justify-center items-center gap-x-8 gap-y-3 text-sm font-medium" style="color: var(--text-secondary);" data-animate="fade-in">
-        <span>SQL</span><span aria-hidden="true" style="color: var(--text-muted);">·</span>
-        <span>Python (pandas)</span><span aria-hidden="true" style="color: var(--text-muted);">·</span>
-        <span>Power BI</span><span aria-hidden="true" style="color: var(--text-muted);">·</span>
-        <span>Excel</span><span aria-hidden="true" style="color: var(--text-muted);">·</span>
-        <span>KNIME</span><span aria-hidden="true" style="color: var(--text-muted);">·</span>
-        <span>Statistical Analysis</span><span aria-hidden="true" style="color: var(--text-muted);">·</span>
-        <span>Data Cleaning</span><span aria-hidden="true" style="color: var(--text-muted);">·</span>
-        <span>Stakeholder Reporting</span>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section id="projects" class="max-w-6xl mx-auto px-5 py-20">
-      <div class="text-center mb-12" data-animate="fade-up">
-        <h2 class="font-display font-bold text-3xl md:text-4xl">Projects</h2>
-        <p class="mt-3 max-w-xl mx-auto" style="color: var(--text-secondary);">
-          Each project is documented end to end: problem statement, data, method, insight, and recommendation, with the full repository available on GitHub.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-6">
-
-        <!-- Project 1: Churn -->
-        <article class="card p-7 flex flex-col" data-animate="fade-up">
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Classification</span>
-          </div>
-          <h3 class="font-display font-bold text-xl mb-4">Customer Churn Risk Analysis, Energy Sector</h3>
-          <dl class="space-y-3 text-sm flex-1" style="color: var(--text-secondary);">
-            <div><dt class="framework-label">Problem</dt><dd>Retention teams were contacting customers with no prioritisation, spending outreach budget on accounts that were never at risk.</dd></div>
-            <div><dt class="framework-label">Data</dt><dd>Consumption and account history for 12,400 meters.</dd></div>
-            <div><dt class="framework-label">Method</dt><dd>Cleaned and engineered features in Python, built and validated a classification model, tested against a held-out set.</dd></div>
-            <div><dt class="framework-label">Insight</dt><dd>The model achieved ROC-AUC 0.919, with churn risk concentrated in identifiable customer segments.</dd></div>
-            <div><dt class="framework-label">Recommendation</dt><dd>Rank all meters into risk tiers and direct retention outreach to the top tier first, replacing untargeted contact.</dd></div>
-          </dl>
-          <div class="mt-6 flex gap-3">
-            <!-- TODO: replace # with the real repo URL -->
-            <a href="#" class="btn-primary px-4 py-2 text-sm font-medium">GitHub Repo</a>
-            <a href="#" class="btn-secondary px-4 py-2 text-sm font-medium">Report</a>
-          </div>
-        </article>
-
-        <!-- Project 2: Compliance gap -->
-        <article class="card p-7 flex flex-col" data-animate="fade-up" data-delay="100">
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="tag">Python</span><span class="tag">pandas</span><span class="tag">Audit Analytics</span>
-          </div>
-          <h3 class="font-display font-bold text-xl mb-4">Regulatory Compliance Gap Analysis, Manufacturing</h3>
-          <dl class="space-y-3 text-sm flex-1" style="color: var(--text-secondary);">
-            <div><dt class="framework-label">Problem</dt><dd>A manufacturer needed to know how ready their product data was for an incoming EU regulatory standard, ahead of the deadline.</dd></div>
-            <div><dt class="framework-label">Data</dt><dd>Technical documentation mapped against the seven data sections required by the standard.</dd></div>
-            <div><dt class="framework-label">Method</dt><dd>Built a weighted scoring pipeline in Python with fully reproducible, automated reporting.</dd></div>
-            <div><dt class="framework-label">Insight</dt><dd>Overall readiness was 60.3%, with four required sections showing zero data coverage.</dd></div>
-            <div><dt class="framework-label">Recommendation</dt><dd>A remediation plan prioritised by section weight, closing the highest-impact gaps first.</dd></div>
-          </dl>
-          <div class="mt-6 flex gap-3">
-            <!-- TODO: replace # with the real repo URL -->
-            <a href="#" class="btn-primary px-4 py-2 text-sm font-medium">GitHub Repo</a>
-            <a href="#" class="btn-secondary px-4 py-2 text-sm font-medium">Report</a>
-          </div>
-        </article>
-
-        <!-- Project 3: NHS (in progress) -->
-        <article class="card p-7 flex flex-col" data-animate="fade-up" data-delay="150">
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">RAP</span>
-          </div>
-          <h3 class="font-display font-bold text-xl mb-4">NHS A&amp;E Winter Performance Analysis</h3>
-          <dl class="space-y-3 text-sm flex-1" style="color: var(--text-secondary);">
-            <div><dt class="framework-label">Problem</dt><dd>Which trusts deteriorated most under winter pressure, which recovered fastest, and where should improvement support be targeted before next winter?</dd></div>
-            <div><dt class="framework-label">Data</dt><dd>NHS England open data: 121 trusts, six months (Oct 2025 to Mar 2026), built as a Reproducible Analytical Pipeline with a tested Python cleaning stage.</dd></div>
-            <div><dt class="framework-label">Method</dt><dd>Python pipeline with unit tests, SQL analysis (CTEs, window functions), and a two-page interactive Power BI dashboard with trust drill-down.</dd></div>
-            <div><dt class="framework-label">Insight</dt><dd>Performance bottomed at 57.0% in January while 12-hour waits spiked 41%, yet attendances fell 1.5%: correlation between volume and performance change was 0.004. A capacity problem, not a demand problem.</dd></div>
-            <div><dt class="framework-label">Recommendation</dt><dd>Target flow and capacity interventions, not demand management; prioritise the South West and the trusts with the steepest January collapse.</dd></div>
-          </dl>
-          <div class="mt-6 flex gap-3">
-            <a href="https://github.com/auwalmusa/nhs-ae-performance-analysis" target="_blank" rel="noopener" class="btn-primary px-4 py-2 text-sm font-medium">GitHub Repo</a>
-            <a href="https://github.com/auwalmusa/nhs-ae-performance-analysis#dashboard" target="_blank" rel="noopener" class="btn-secondary px-4 py-2 text-sm font-medium">Dashboard</a>
-          </div>
-        </article>
-
-        <!-- Project 4: SQL deep dive (in progress) -->
-        <article class="card p-7 flex flex-col" data-animate="fade-up" data-delay="200">
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="tag">SQL</span><span class="tag">Window Functions</span><span class="tag">CTEs</span>
-            <span class="tag" style="background: var(--bg-accent); color: var(--text-secondary);">In Progress</span>
-          </div>
-          <h3 class="font-display font-bold text-xl mb-4">SQL Deep Dive: UK Open Data</h3>
-          <dl class="space-y-3 text-sm flex-1" style="color: var(--text-secondary);">
-            <div><dt class="framework-label">Problem</dt><dd>A business analysis built entirely in SQL, answering a defined set of commercial questions from a UK public dataset.</dd></div>
-            <div><dt class="framework-label">Method</dt><dd>Complex joins, window functions, and CTEs, with every query documented and results written up as a short business report.</dd></div>
-            <div><dt class="framework-label">Status</dt><dd>In build. Repository and report will be linked here on completion.</dd></div>
-          </dl>
-          <div class="mt-6 flex gap-3">
-            <span class="btn-secondary px-4 py-2 text-sm font-medium opacity-60 cursor-default" aria-disabled="true">Coming Soon</span>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- ============ HOW I WORK ============ -->
-    <section id="process" style="background: var(--bg-secondary); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-      <div class="max-w-6xl mx-auto px-5 py-20">
-        <h2 class="font-display font-bold text-3xl md:text-4xl text-center mb-12" data-animate="fade-up">How I Work</h2>
-        <div class="grid md:grid-cols-3 gap-6">
-          <div class="text-center px-4" data-animate="fade-up">
-            <div class="w-10 h-10 mx-auto rounded-full flex items-center justify-center font-bold text-sm mb-4" style="background: var(--accent-subtle); color: var(--accent);">1</div>
-            <h3 class="font-display font-bold text-lg mb-2">Define the business question</h3>
-            <p class="text-sm" style="color: var(--text-secondary);">Every analysis starts with a written problem statement agreed with stakeholders, not with a dataset.</p>
-          </div>
-          <div class="text-center px-4" data-animate="fade-up" data-delay="100">
-            <div class="w-10 h-10 mx-auto rounded-full flex items-center justify-center font-bold text-sm mb-4" style="background: var(--accent-subtle); color: var(--accent);">2</div>
-            <h3 class="font-display font-bold text-lg mb-2">Clean, analyse, validate</h3>
-            <p class="text-sm" style="color: var(--text-secondary);">Reproducible pipelines in SQL and Python, with quality checks and validation before any figure is reported.</p>
-          </div>
-          <div class="text-center px-4" data-animate="fade-up" data-delay="200">
-            <div class="w-10 h-10 mx-auto rounded-full flex items-center justify-center font-bold text-sm mb-4" style="background: var(--accent-subtle); color: var(--accent);">3</div>
-            <h3 class="font-display font-bold text-lg mb-2">Communicate for action</h3>
-            <p class="text-sm" style="color: var(--text-secondary);">Findings delivered as dashboards, reports, and presentations that lead with the recommendation.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="max-w-3xl mx-auto px-5 py-20 text-center">
-      <h2 class="font-display font-bold text-3xl md:text-4xl mb-6" data-animate="fade-up">About</h2>
-      <div class="space-y-4 text-base" style="color: var(--text-secondary);" data-animate="fade-up" data-delay="100">
-        <p>I am a data analyst with a scientific research background, which means every number I report has been questioned, validated, and reproduced before it reaches a stakeholder.</p>
-        <p>I have worked in regulated environments across laboratory quality control and healthcare operations, so I am comfortable with data governance, audit trails, and the standards that regulated organisations expect.</p>
-        <p class="text-sm" style="color: var(--text-muted);">PhD (UWE Bristol) · Chartered Chemist, MRSC · PGCert Data Science and AI</p>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT / FINAL CTA ============ -->
-    <section id="contact" style="background: var(--bg-accent); border-top: 1px solid var(--border);">
-      <div class="max-w-3xl mx-auto px-5 py-20 text-center">
-        <h2 class="font-display font-bold text-3xl md:text-4xl mb-4" data-animate="fade-up">Let's Talk</h2>
-        <p class="mb-8 max-w-xl mx-auto" style="color: var(--text-secondary);" data-animate="fade-up" data-delay="100">
-          Open to Data Analyst, Performance Analyst and Business Intelligence Analyst roles across the UK.
-        </p>
-        <div class="flex flex-wrap justify-center gap-4" data-animate="fade-up" data-delay="200">
-          <a href="mailto:auwal@auwalmusa.com" class="btn-primary px-6 py-3 font-medium">Email Me</a>
-          <a href="https://www.linkedin.com/in/auwal-musa/" target="_blank" rel="noopener" class="btn-secondary px-6 py-3 font-medium">LinkedIn</a>
-          <a href="https://github.com/auwalmusa" target="_blank" rel="noopener" class="btn-secondary px-6 py-3 font-medium">GitHub</a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer style="background: var(--bg-secondary); border-top: 1px solid var(--border);">
-    <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm" style="color: var(--text-muted);">
-      <p>&copy; <span id="year"></span> Auwal Musa</p>
-      <div class="flex gap-6">
-        <a href="#projects" class="hover:opacity-70 transition">Projects</a>
-        <a href="#about" class="hover:opacity-70 transition">About</a>
-        <a href="#contact" class="hover:opacity-70 transition">Contact</a>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    // Footer year
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Dark / light mode
-    const toggle = document.getElementById('theme-toggle');
-    const html = document.documentElement;
-    const sun = document.getElementById('icon-sun');
-    const moon = document.getElementById('icon-moon');
-
-    function applyIcons() {
-      const dark = html.classList.contains('dark');
-      sun.classList.toggle('hidden', !dark);
-      moon.classList.toggle('hidden', dark);
-    }
-
-    if (localStorage.getItem('theme') === 'dark' ||
-        (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-      html.classList.add('dark');
-    }
-    applyIcons();
-
-    toggle.addEventListener('click', () => {
-      html.classList.toggle('dark');
-      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
-      applyIcons();
-    });
-
-    // Scroll entrance animations
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const el = entry.target;
-          const type = el.dataset.animate;
-          anime({
-            targets: el,
-            opacity: [0, 1],
-            translateY: type === 'fade-up' ? [30, 0] : [0, 0],
-            duration: 700,
-            easing: 'easeOutCubic',
-            delay: parseInt(el.dataset.delay || 0)
-          });
-          observer.unobserve(el);
-        }
-      });
-    }, { threshold: 0.15 });
-
-    document.querySelectorAll('[data-animate]').forEach(el => {
-      el.style.opacity = '0';
-      observer.observe(el);
-    });
-  </script>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+<a class="monogram" href="#top" aria-label="Auwal Musa, home">AM<span>.</span></a>
+<nav aria-label="Primary">
+<a href="#research">Research</a><a href="#software">Software</a><a href="#publications">Publications</a><a href="analytics/">Analytics</a><a href="https://github.com/auwalmusa" class="out">GitHub</a>
+</nav>
+<button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.3A9 9 0 0 1 9.7 3.8 8.6 8.6 0 1 0 20.2 14.3Z"/></svg></button>
+</header>
+<main id="main" class="wrap">
+<section class="intro" aria-labelledby="name">
+<img src="auwal.png" width="150" height="150" alt="Auwal Musa" class="portrait">
+<div><div class="eyebrow">Research scientist <span>/</span> Bristol, UK</div>
+<h1 id="name">Auwal Musa, PhD</h1>
+<p>Electrochemistry, battery diagnostics and scientific computing</p></div>
+<div class="credentials"><b>Chartered Chemist</b><span>CChem, MRSC</span></div>
+</section>
+<section class="feature" id="research" aria-labelledby="question">
+<div class="copy">
+<div class="brand"><img src="assets/mark.svg" alt="" width="30" height="30">Battery Diagnostics <span>Field study 01</span></div>
+<h2 id="question">Did Cell 1 really<br>fall to 0.649&nbsp;V?</h2>
+<p>If one cell fell that far, why did the pack still read 26.680&nbsp;V? I compared the pack voltage with the sum of all eight cells across 17,281 field records.</p>
+<div class="actions"><a class="primary out" href="https://github.com/auwalmusa/battery-diagnostics/blob/main/docs/cell-1.pdf">Read the report <small>PDF</small></a><a class="out" href="https://github.com/auwalmusa/battery-diagnostics#quick-start">Run the analysis</a></div>
+</div>
+<figure aria-labelledby="figure-title">
+<div class="plot-head"><b id="figure-title">System 14 <span>/</span> Voltage (V)</b><button id="reset" type="button" hidden>Cell 1 minimum <span aria-hidden="true">↺</span></button></div>
+<div class="legend"><span><i></i>Pack <b id="pack">26.680 V</b></span><span><i></i>Cell sum <b id="sum">24.004 V</b></span></div>
+<div class="plot">
+<img src="assets/voltages.svg" width="610" height="307" alt="Pack voltage stays near 27 V. The sum of eight cell voltages falls in two stages, approaching 24 V.">
+<svg class="cursor" viewBox="0 0 610 307" aria-hidden="true">
+<g id="pointer" transform="translate(387.97 0)">
+<path d="M0 32V259" stroke="#cddfff" stroke-width="1.8" stroke-dasharray="4 5"/>
+<circle id="p1" cy="59.36" r="6.5" fill="#73e2cc"/>
+<circle id="p2" cy="254.708" r="6.5" fill="#ffad63"/>
+</g></svg>
+<input hidden id="time" type="range" min="0" max="17280" value="10815" step="1" aria-label="Inspect field measurements in five-second steps" aria-describedby="hint">
+</div>
+<div class="readout"><span id="clock">13 Aug · 03:01:15</span><b id="gap">2.676 V gap</b></div>
+<figcaption><span id="hint">12 to 13 August 2018</span><a href="#data">Data source</a></figcaption>
+</figure>
+</section>
+<section id="programme" aria-labelledby="prog-title" class="programme">
+<div class="sectionbar"><h2 id="prog-title">Battery Diagnostics programme</h2><a href="#method">How I investigated Cell 1 <span aria-hidden="true">↓</span></a></div>
+<div class="row"><span class="num">01</span><h3><a href="#method">Battery failure investigation</a></h3><p>Distinguishing a cell fault from a measurement fault.</p><a class="out status" href="https://github.com/auwalmusa/battery-diagnostics">Report and code</a></div>
+<div class="row"><span class="num">02</span><h3>SimpleDiag</h3><p>Software for testing the assumptions behind a battery diagnosis.</p><span class="status">Private prototype</span></div>
+<div class="row"><span class="num">03</span><h3>Battery Diagnostics with PyBaMM</h3><p>How much charge can the same cell deliver at two discharge rates?</p><span class="status">Episode 01 in progress</span></div>
+</section>
+<section class="block" id="method">
+<div><p class="eyebrow">Field study 01</p><h2>What would settle the diagnosis?</h2></div>
+<div>
+<p class="lead">At 03:01:15, the pack read 26.680&nbsp;V. The other seven cells accounted for 23.355&nbsp;V. That left <strong>3.325&nbsp;V</strong> for Cell&nbsp;1, yet its channel recorded <strong>0.649&nbsp;V</strong>.</p>
+<p>The calculation assumes accurate, synchronised measurements at compatible points. It identifies a discrepancy. It cannot tell us which channel to trust.</p>
+<p>I would flag the apparent undervoltage for safety review and compare the log with an independent terminal measurement under an approved laboratory protocol. That test remains a proposal. The physical cause is open.</p>
+<div class="inline"><a class="out" href="https://github.com/auwalmusa/battery-diagnostics/blob/main/docs/investigation.md">Review the test plan</a><a class="out" href="https://github.com/auwalmusa/battery-diagnostics/actions/workflows/verify.yml">Automated checks</a></div>
+<details class="code"><summary>Reproduce the result in Python</summary>
+<p>With Git and Python 3.12 installed, run these commands in a terminal. The repository includes the 24-hour extract.</p>
+<pre><code>git clone https://github.com/auwalmusa/battery-diagnostics.git
+cd battery-diagnostics
+python -m diagnostics
+python -m unittest discover -s tests -v</code></pre>
+<p>Compare <code>outputs/summary.json</code> with the <a href="https://github.com/auwalmusa/battery-diagnostics/blob/main/examples/expected.json">expected result</a>. The first minimum has a residual of 2,676&nbsp;mV.</p></details>
+<p class="note" id="data">Field data from <a href="https://doi.org/10.5281/zenodo.13715694">Schaeffer et al. (2024), BattGP</a>, System 14, under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. I selected 24 hours of five-second readings, summed eight cell voltages and plotted the result against pack voltage. The graph shows one-minute extrema. The cursor reads individual samples. <a href="https://github.com/auwalmusa/battery-diagnostics/blob/main/examples/README.md">Full attribution and method</a>.</p>
+</div>
+</section>
+<section class="block" id="about">
+<div><p class="eyebrow">About</p><h2>From sensors to batteries</h2></div>
+<div><p class="lead">My starting point is a measurement. What changed in the system, and what might have changed in the way we measured it?</p>
+<p>During my PhD at UWE Bristol, I studied how electrode materials and fabrication affect the detection of estradiol in water. Today I bring that experience to battery field data, combining electrochemistry, experimental design and Python.</p>
+<p>Through Battery Diagnostics, I publish investigations and develop worked examples that show how to read a discharge curve, compare competing explanations and decide what to measure next.</p></div>
+</section>
+<section id="software" class="block">
+<div><p class="eyebrow">Scientific computing</p><h2>Research software</h2></div>
+<div class="entries">
+<article><h3><a class="out" href="https://github.com/auwalmusa/dbp-maturity-framework">Digital Battery Passport</a></h3><p>Two organisations can score 2 out of 4 and have different weaknesses. A Python model separates technical capability, data standards and governance.</p></article>
+<article><h3><a class="out" href="https://github.com/auwalmusa/petrovault-qa">PetroVault-QA</a></h3><p>How well do well-log models transfer to an unseen well? Explore quality checks, predictions and the difference between expected and observed coverage.</p></article>
+<article><h3><a class="out" href="https://github.com/auwalmusa/pesticide-data-analysis">Freshwater monitoring</a></h3><p>Site maps and LC-MS records for five neonicotinoids across 29 monitoring sites.</p></article>
+</div>
+</section>
+<section class="block" id="publications">
+<div><p class="eyebrow">Electrochemical sensing</p><h2>Selected publications</h2></div>
+<div class="entries papers">
+<article><p>Biosensors · 2023</p><h3><a class="out" href="https://doi.org/10.3390/bios13040491">An Electrochemical Screen-Printed Sensor Based on Gold-Nanoparticle-Decorated Reduced Graphene Oxide–Carbon Nanotubes Composites for the Determination of 17-β Estradiol</a></h3></article>
+<article><p>Chemosensors · 2023</p><h3><a class="out" href="https://doi.org/10.3390/chemosensors11060337">Graphene-based electrodes for monitoring of Estradiol</a></h3></article>
+<article><p>TrAC Trends in Analytical Chemistry · 2021</p><h3><a class="out" href="https://doi.org/10.1016/j.trac.2021.116254">Recent progress in screen-printed electrochemical sensors and biosensors for the detection of estrogens</a></h3></article>
+</div>
+</section>
+<section id="projects" class="block">
+<div><p class="eyebrow">Applied data science</p><h2>Data analytics</h2></div>
+<div><p class="lead">I also build reproducible analyses and dashboards for healthcare, research funding and operational decisions.</p><a href="analytics/" class="next">Explore the analytics portfolio <span aria-hidden="true">→</span></a></div>
+</section>
+</main>
+<footer id="contact"><div class="wrap"><div><strong>Auwal Musa, PhD</strong><span>Bristol, United Kingdom</span></div><div class="inline"><a class="out" href="https://www.linkedin.com/in/auwal-musa/">LinkedIn</a><a class="out" href="https://github.com/auwalmusa">GitHub</a><a href="#top">Back to top ↑</a></div></div></footer>
 </body>
 </html>

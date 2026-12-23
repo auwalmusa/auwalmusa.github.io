@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data analytics | Auwal Musa, PhD</title>
+<meta name="description" content="Auwal Musa’s data analytics portfolio. Explore NHS performance, research funding, environmental monitoring and operational analysis with Python, SQL and Power BI.">
+<link rel="canonical" href="https://auwalmusa.github.io/analytics/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Data analytics | Auwal Musa, PhD">
+<meta property="og:description" content="Explore reproducible analyses of NHS performance, research funding and freshwater monitoring.">
+<meta property="og:image" content="https://auwalmusa.github.io/assets/winter.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script defer src="../assets/ui.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+<a class="monogram" href="../" aria-label="Auwal Musa, home">AM<span>.</span></a>
+<nav aria-label="Primary"><a href="../">Research</a><a href="#projects">Projects</a><a href="#process">How I work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.3A9 9 0 0 1 9.7 3.8 8.6 8.6 0 1 0 20.2 14.3Z"/></svg></button>
+</header>
+<main id="main" class="wrap">
+<section class="intro analytics-head">
+<div><div class="eyebrow">Auwal Musa, PhD <span>/</span> Bristol, UK</div>
+<h1>Data analytics</h1>
+<p>I use Python, SQL and Power BI to investigate changes in public services, funding and operations.</p></div>
+</section>
+<section class="feature nhs" id="nhs" aria-labelledby="nhs-title">
+<div class="copy">
+<div class="brand"><img src="../assets/mark.svg" alt="" width="30" height="30">NHS England <span>Winter 2025/26</span></div>
+<h2 id="nhs-title">A&amp;E under<br>winter pressure</h2>
+<p>Across 121 providers, four-hour performance fell to 57.0% in January and recovered to 63.9% in March. Which trusts saw the sharpest changes?</p>
+<div class="actions"><a class="primary out" href="https://github.com/auwalmusa/nhs-ae-performance-analysis/blob/main/reports/National-overview.png">Dashboard</a><a class="out" href="https://github.com/auwalmusa/nhs-ae-performance-analysis">Code and data</a></div>
+</div>
+<figure>
+<div class="plot-head"><b>Type 1 attendances within four hours (%)</b></div>
+<svg class="trend" viewBox="0 0 550 285" role="img" aria-label="October 59.9%, November 60.1%, December 59.3%, January 57%, February 59.1%, March 63.9%.">
+<path d="M54 52H520M54 112H520M54 172H520M54 232H520" fill="none" stroke="#415f9b"/>
+<g fill="#deebff" font-size="18">
+<text x="10" y="58">64</text><text x="10" y="118">61</text><text x="10" y="178">58</text><text x="10" y="238">55</text>
+<g text-anchor="middle"><text x="60" y="265">Oct</text><text x="150" y="265">Nov</text><text x="240" y="265">Dec</text><text x="330" y="265">Jan</text><text x="420" y="265">Feb</text><text x="510" y="265">Mar</text></g></g>
+<path d="M60 134L150 130L240 146L330 192L420 150L510 54" fill="none" stroke="#73e2cc" stroke-width="4"/>
+<g fill="#73e2cc"><circle cx="60" cy="134" r="6"/><circle cx="150" cy="130" r="6"/><circle cx="240" cy="146" r="6"/><circle cx="330" cy="192" r="7" fill="#ffad63"/><circle cx="420" cy="150" r="6"/><circle cx="510" cy="54" r="7"/></g>
+<g font-size="22" font-weight="700" fill="#73e2cc" text-anchor="middle"><text x="510" y="33">63.9%</text><text x="330" y="168" fill="#ffad63">57.0%</text></g>
+</svg>
+<figcaption><span>October 2025 to March 2026</span><a href="https://github.com/auwalmusa/nhs-ae-performance-analysis/blob/main/reports/sql_answers.md">SQL results</a></figcaption>
+</figure>
+</section>
+<section class="block" id="projects">
+<div><p class="eyebrow">Public data</p><h2>Selected projects</h2></div>
+<div class="entries">
+<article><h3><a class="out" href="https://github.com/auwalmusa/nhs-ae-performance-analysis">NHS A&amp;E winter performance</a></h3>
+<p>I used Python to remove aggregate rows and identify providers with activity in every month. DuckDB queries compare performance and waiting times across trusts. The January fall warrants a closer look at patient flow and capacity. Monthly figures alone cannot establish the cause.</p>
+<div class="inline"><a href="https://github.com/auwalmusa/nhs-ae-performance-analysis/blob/main/reports/Trust-drill-down.png">Trust dashboard</a><a href="https://github.com/auwalmusa/nhs-ae-performance-analysis/blob/main/sql/analysis_questions.sql">SQL queries</a></div></article>
+<article><h3><a class="out" href="https://github.com/auwalmusa/ukri-research-output-dynamics">UKRI research funding</a></h3>
+<p>Applications, awards and collaborations across five financial years. I used PostgreSQL, Power Query and DAX to compare grant categories and funding decisions.</p>
+<div class="inline"><a href="https://github.com/auwalmusa/ukri-research-output-dynamics/blob/main/resource/ukri_funding.png">Dashboard</a><a href="https://github.com/auwalmusa/ukri-research-output-dynamics/blob/main/UKRI_Funding_Dashboard.pbix">Power BI file</a></div></article>
+<article><h3><a class="out" href="https://github.com/auwalmusa/oda-research-funding-dashboard">ODA research funding</a></h3>
+<p>Where does UK development research funding go? This Power BI dashboard compares allocations by region, funder and research theme.</p></article>
+<article><h3><a class="out" href="https://github.com/auwalmusa/pesticide-data-analysis">Freshwater monitoring</a></h3>
+<p>I compared 47 site-year records across 29 sites, separating the number of pesticides detected from the concentrations reported at each location.</p></article>
+</div></section>
+<section class="block" id="operations">
+<div><p class="eyebrow">Operational decisions</p><h2>Case studies</h2></div>
+<div class="entries">
+<article><h3>Customer churn risk in the energy sector</h3><p>Retention teams needed to prioritise outreach. I used consumption and account histories covering 12,400 meters to build a Python classification model. The reported ROC-AUC on held-out data was 0.919. I recommended contacting customers in the highest risk tier first.</p><p class="note">Python · pandas · scikit-learn</p></article>
+<article><h3>Manufacturing data readiness</h3><p>I mapped technical documentation to seven required data sections and built a weighted scoring pipeline. Overall readiness was 60.3%, with no coverage in four sections. I recommended prioritising the gaps by weight.</p><p class="note">Python · pandas · Automated reporting</p></article>
+<article><h3>SQL deep dive into UK open data</h3><p>An analysis in progress using joins, window functions and common table expressions to answer a set of business questions.</p></article>
+</div></section>
+<section class="block" id="process"><div><p class="eyebrow">Method</p><h2>How I work</h2></div>
+<div class="entries"><article><h3>Define the decision</h3><p>I agree the question with stakeholders and identify the decision the analysis needs to inform.</p></article>
+<article><h3>Make the analysis reproducible</h3><p>I document cleaning rules, check the population and test the calculations in Python and SQL before interpreting changes.</p></article>
+<article><h3>Report the evidence</h3><p>I present the recommendation alongside the results, assumptions and uncertainties that matter to the decision.</p></article></div></section>
+<section class="block" id="about"><div><p class="eyebrow">Background</p><h2>About me</h2></div>
+<div><p class="lead">I’m a data analyst and Chartered Chemist with experience in laboratory quality control and healthcare operations.</p>
+<p>I hold a PhD from UWE Bristol and a PGCert in Data Science and AI. My tools include Python, SQL, Power BI, Excel and KNIME.</p>
+<p>I’m open to data analyst, performance analyst and business intelligence roles across the UK.</p>
+<a class="next" href="../">Explore my scientific work →</a></div></section>
+</main>
+<footer id="contact"><div class="wrap"><div><strong>Auwal Musa, PhD</strong><span>Bristol, United Kingdom</span></div>
+<div class="inline"><a href="mailto:auwal@auwalmusa.com">Email</a><a class="out" href="https://www.linkedin.com/in/auwal-musa/">LinkedIn</a><a class="out" href="https://github.com/auwalmusa">GitHub</a><a href="#top">Back to top ↑</a></div></div></footer>
+</body>
+</html>
